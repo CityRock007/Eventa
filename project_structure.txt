@@ -1,0 +1,39 @@
+/lib
+  main.dart
+  /screens
+    login_screen.dart
+    home_screen.dart
+    event_details_screen.dart
+    ticket_screen.dart
+    qr_checkin_screen.dart
+  /widgets
+  /models
+  /providers
+  /services
+    api_service.dart
+    payment_service.dart
+    notification_service.dart
+
+/backend
+  server.js
+  /routes
+    auth.js
+    event.js
+    ticket.js
+    payment.js
+  /controllers
+  /models
+  /middlewares
+  /config
+    db.js
+    mail.js
+
+/assets
+  /images
+  /icons
+  /qr_samples
+
+/docs
+  api_endpoints.md
+  system_architecture.png
+  feature_list.md
