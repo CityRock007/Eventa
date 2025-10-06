@@ -1,0 +1,11 @@
+Attendees / Organizers → Eventa Mobile & Web App (Flutter)
+│
+│──> REST API (Node.js + Express)
+│
+│──> MongoDB Database (Atlas or ReinHost Cloud)
+│
+│──> Payment Gateway (Paystack / Flutterwave)
+│
+│──> Email & Push Notifications (Firebase / SMTP)
+│
+└──> Hosting (ReinHost VPS / cPanel)
